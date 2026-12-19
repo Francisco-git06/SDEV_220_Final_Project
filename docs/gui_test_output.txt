@@ -1,0 +1,68 @@
+
+=== 1. Program starts and loads saved data
+Rows shown: 10
+Status bar: Loaded 10 item(s).
+
+=== 2. Add a new item: Canned Peas / Canned Goods / 15
+Status bar: Added 15 x Canned Peas.
+Rows shown: 11
+
+=== 3. Give out 5 Spaghetti (30 -> 25)
+Spaghetti now: ('Spaghetti', 'Grains & Pasta', 25, 'OK')
+Status bar: Gave out 5 of Spaghetti.
+
+=== 4. Add 20 Canned Black Beans (8 -> 28, LOW goes away)
+Beans now: ('Canned Black Beans', 'Canned Goods', 28, 'OK')
+
+=== 5. ERROR TEST: give out 10 Diapers when only 3 exist
+[showerror] Cannot Update: Cannot give out 10. Only 3 of 'Diapers (size 4)' on hand.
+Diapers still: ('Diapers (size 4)', 'Baby & Hygiene', 3, 'LOW')
+
+=== 6. ERROR TEST: letters in quantity box
+[showerror] Invalid Input: Quantity must be a whole number (like 5).
+
+=== 7. ERROR TEST: blank name
+[showerror] Invalid Input: Item name cannot be blank.
+
+=== 8. ERROR TEST: negative quantity
+[showerror] Invalid Input: Quantity must be 0 or more.
+
+=== 9. ERROR TEST: no row selected
+[showinfo] No Item Selected: Please click an item in the table first.
+
+=== 10. ERROR TEST: blank search
+[showinfo] Search: Type part of an item name to search.
+
+=== 11. Search for 'canned'
+   ('Canned Corn', 'Canned Goods', 42, 'OK')
+   ('Canned Black Beans', 'Canned Goods', 28, 'OK')
+   ('Canned Tuna', 'Meat & Protein', 25, 'OK')
+   ('Canned Peas', 'Canned Goods', 15, 'OK')
+Status bar: Found 4 item(s) matching 'canned'.
+
+=== 12. Show Low Stock
+   ('White Rice (1 lb)', 'Grains & Pasta', 5, 'LOW')
+   ('Shelf-Stable Milk', 'Dairy & Eggs', 9, 'LOW')
+   ('Diapers (size 4)', 'Baby & Hygiene', 3, 'LOW')
+Status bar: 3 item(s) at or below 10.
+
+=== 13. Category Totals (dictionary)
+[showinfo] Category Totals: Baby & Hygiene: 3
+Beverages: 14
+Canned Goods: 85
+Dairy & Eggs: 9
+Grains & Pasta: 30
+Meat & Protein: 25
+Other: 18
+Produce: 12
+
+=== 14. Remove Peanut Butter
+Peanut Butter present? False
+[askyesno] Confirm Remove: Remove 'Peanut Butter' from the inventory?
+
+=== 15. Close and reopen: data is saved
+Rows after reopening: 10
+Status bar: Loaded 10 item(s).
+Canned Peas saved? True
+
+ALL GUI CHECKS COMPLETED WITHOUT ERRORS

@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Canned Black Beans",
+        "category": "Canned Goods",
+        "quantity": 8
+    },
+    {
+        "name": "Spaghetti",
+        "category": "Grains & Pasta",
+        "quantity": 30
+    },
+    {
+        "name": "White Rice (1 lb)",
+        "category": "Grains & Pasta",
+        "quantity": 5
+    },
+    {
+        "name": "Peanut Butter",
+        "category": "Other",
+        "quantity": 18
+    },
+    {
+        "name": "Apples (bag)",
+        "category": "Produce",
+        "quantity": 12
+    },
+    {
+        "name": "Shelf-Stable Milk",
+        "category": "Dairy & Eggs",
+        "quantity": 9
+    },
+    {
+        "name": "Canned Tuna",
+        "category": "Meat & Protein",
+        "quantity": 25
+    },
+    {
+        "name": "Bottled Water (case)",
+        "category": "Beverages",
+        "quantity": 14
+    },
+    {
+        "name": "Diapers (size 4)",
+        "category": "Baby & Hygiene",
+        "quantity": 3
+    },
+    {
+        "name": "canned carrots",
+        "category": "Canned Goods",
+        "quantity": 2
+    }
+]

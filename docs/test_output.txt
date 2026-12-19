@@ -1,0 +1,24 @@
+test_blank_name_rejected (__main__.TestFoodItem.test_blank_name_rejected) ... ok
+test_creates_item (__main__.TestFoodItem.test_creates_item) ... ok
+test_negative_quantity_rejected (__main__.TestFoodItem.test_negative_quantity_rejected) ... ok
+test_non_integer_quantity_rejected (__main__.TestFoodItem.test_non_integer_quantity_rejected) ... ok
+test_to_dict (__main__.TestFoodItem.test_to_dict) ... ok
+test_add_duplicate_combines_quantity (__main__.TestInventory.test_add_duplicate_combines_quantity) ... ok
+test_add_new_item (__main__.TestInventory.test_add_new_item) ... ok
+test_add_stock (__main__.TestInventory.test_add_stock) ... ok
+test_cannot_give_out_more_than_on_hand (__main__.TestInventory.test_cannot_give_out_more_than_on_hand) ... ok
+test_category_totals_dictionary (__main__.TestInventory.test_category_totals_dictionary) ... ok
+test_give_out (__main__.TestInventory.test_give_out) ... ok
+test_load_damaged_file_raises (__main__.TestInventory.test_load_damaged_file_raises) ... ok
+test_load_missing_file_is_ok (__main__.TestInventory.test_load_missing_file_is_ok) ... ok
+test_low_stock (__main__.TestInventory.test_low_stock) ... ok
+test_remove_item (__main__.TestInventory.test_remove_item) ... ok
+test_remove_missing_item_raises (__main__.TestInventory.test_remove_missing_item_raises) ... ok
+test_save_and_load (__main__.TestInventory.test_save_and_load) ... ok
+test_search_no_match (__main__.TestInventory.test_search_no_match) ... ok
+test_search_partial_and_case_insensitive (__main__.TestInventory.test_search_partial_and_case_insensitive) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.002s
+
+OK
